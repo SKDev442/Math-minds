@@ -1,0 +1,126 @@
+.Homebody{
+    /* background: rgb(61, 15, 81); */
+    background: url(https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8663.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.tbody{
+
+ background: url(https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8663.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.Homebody @container{
+    
+    color: aliceblue;
+}
+
+.sbox:hover{
+    cursor: pointer;
+}
+
+.stBt{
+    background: purple;
+}
+
+
+#root{
+    background: purple;
+}
+
+.purple{
+    background: rgb(96, 2, 96);
+}
+
+.progress{
+    
+    accent-color: blue;
+    width:100%;
+    margin-top:4vh ;
+}
+
+.ph{
+    text-align: center;
+    font-weight: bold;
+}
+
+.dbox{
+    border: 3px solid rgb(232, 228, 228);
+     background: url(https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8663.jpg?semt=ais_hybrid&w=740&q=80);
+
+    color: grey;
+    width: 40vw;
+    font-weight: bold;
+    border-radius: 30px;
+    position: relative;
+   
+    margin: auto;
+    flex-direction: column;
+    align-items: center;
+  
+}
+
+.dbox p{
+    text-align: center;
+    color: aliceblue;
+}
+
+.dbox button{
+    color: aliceblue;
+    border-radius: 6vh;
+    border: 2px solid aliceblue;
+    font-weight: bold;
+    
+}
+
+.mainBox{
+    position: relative;
+}
+
+.oBox{
+width: 80%;
+margin: auto;
+}
+
+.oCont{
+    justify-content: center;
+    
+}
+
+.starBox{
+    display: flex;
+    gap: 2vw;
+}
+
+
+.pCont{
+    background: url(https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8663.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size:200% 200%;
+}
+
+.borderCont{
+    border: 2px solid white;
+    
+}
+
+.navbar{
+    background: url(https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8663.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+
+
+/* Remove focus outline from recharts graph */
+.recharts-wrapper:focus,
+.recharts-surface:focus,
+.recharts-cartesian-grid:focus,
+.recharts-responsive-container:focus,
+.recharts-line-chart:focus,
+.recharts-layer:focus,
+svg:focus {
+  outline: none !important;
+}
